@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────
+# Useful Links page (/useful-links/)
+# Add a category by adding a new item under "categories".
+# Add a link by adding an item under that category's "links".
+#   title:       Link name shown on the card (required)
+#   url:         Full URL (required)
+#   description: Short one-line description (optional)
+# Leave a category's "name" empty to show its links without a heading.
+# ──────────────────────────────────────────────────────────────
+categories:
+  - name: ""
+    links:
+      - title: "Mahidol Oxford Tropical Medicine Research Unit (MORU)"
+        url: "https://www.tropmedres.ac/"
+        description: "The research unit where the RSE Group is based."
+      - title: "Centre for Tropical Medicine and Global Health, University of Oxford"
+        url: "https://www.tropicalmedicine.ox.ac.uk/"
+        description: "Oxford's centre for tropical medicine research."
+      - title: "Mathematical and Economic Modelling (MAEMOD)"
+        url: "https://maemod-moru.github.io/"
+        description: "MAEMOD's site for sharing software, code, data and research projects."
+      - title: "TDMod.Net – Tropical Diseases Modelling Network"
+        url: "https://moru-rse.github.io/TDMod.Net/"
+        description: "Regional network using mathematical and economic modelling for tropical diseases."
+      - title: "MAEMOD Research Workstation User Guide"
+        url: "https://slphyx.github.io/maemod-workstation-guide/"
+        description: "Setup and usage guide for the MAEMOD Research Workstation."

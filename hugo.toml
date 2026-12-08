@@ -64,6 +64,11 @@ pagerSize = 10
   weight = 5
 
 [[menus.main]]
+  name   = "Useful Links"
+  url    = "/useful-links/"
+  weight = 6
+
+[[menus.main]]
   name   = "Contact"
   url    = "/contact/"
-  weight = 6
+  weight = 7
