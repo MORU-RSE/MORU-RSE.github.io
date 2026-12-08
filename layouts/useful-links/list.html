@@ -17,7 +17,7 @@
 <section class="links-section">
   <div class="container">
 
-    {{ range hugo.Data.useful_links.categories }}
+    {{ range .Site.Data.useful_links.categories }}
     <div class="links-category fade-up">
       {{ if .name }}
       <div class="links-category-header">
